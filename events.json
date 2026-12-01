@@ -1,17 +1,5 @@
 [
   {
-    "id": "7ibtv35tiao4ascb76prrvv5q1@google.com@20261002T1030",
-    "title": "Kundalini Yoga Class",
-    "date": "2026-10-02T10:30:00",
-    "end": "2026-10-02T12:30:00",
-    "time": "10:30 AM \u2013 12:30 PM",
-    "category": "class",
-    "location": "The Glebe Centre, Vicarage Rd, Crawley Down, Crawley RH10 4JJ, UK",
-    "price": 0,
-    "paymentLink": "https://book.stripe.com/cNi00i82Yf7f1219Mj4wM05",
-    "description": "Kundalini Yoga is the yoga of awareness using the movement, breath and mantra"
-  },
-  {
     "id": "7ibtv35tiao4ascb76prrvv5q1_R20261009T093000@google.com@20261009T1030",
     "title": "Kundalini Yoga Class",
     "date": "2026-10-09T10:30:00",
