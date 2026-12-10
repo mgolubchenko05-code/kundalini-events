@@ -252,6 +252,18 @@
     "description": "Kundalini Yoga is the yoga of awareness using the movement, breath and mantra"
   },
   {
+    "id": "1lkk3h88dqm7oq1c5tj79nnb21@google.com@20261218T1830",
+    "title": "Gong Bath",
+    "date": "2026-12-18T18:30:00",
+    "end": "2026-12-18T20:30:00",
+    "time": "6:30 PM \u2013 8:30 PM",
+    "category": "sound",
+    "location": "The Glebe Centre Crawley Down",
+    "price": 0,
+    "paymentLink": "https://book.stripe.com/6oU00ibfa5wF5ihcYv4wM0i",
+    "description": "Immerse yourself in the healing vibrations of gongs and sacred sounds, allowing your body to deeply relax, your Mind quieten and your inner balance restored\nGong Bath Booking Link:"
+  },
+  {
     "id": "78oiltkqn1fcf2s89acvhecj60@google.com@20261221T1815",
     "title": "Kundalini Yoga Class",
     "date": "2026-12-21T18:15:00",
@@ -262,6 +274,18 @@
     "price": 0,
     "paymentLink": "https://book.stripe.com/bJe00ifvq9MV6mlbUr4wM0f",
     "description": "Powerful practice combining breathwork, movement, meditation and mantra to release stress, strengthen your nevous system and activate pineal gland - the master gland to reconnect to your ineer peace and Vitality."
+  },
+  {
+    "id": "0fad21lqi78ela9g7hj0nd2efc@google.com@20270110T1800",
+    "title": "New Year Gong Bath",
+    "date": "2027-01-10T18:00:00",
+    "end": "2027-01-10T20:00:00",
+    "time": "6:00 PM \u2013 8:00 PM",
+    "category": "sound",
+    "location": "The Glebe Centre, Crawley Down, RH104JJ",
+    "price": 0,
+    "paymentLink": "https://book.stripe.com/6oU00ibfa5wF5ihcYv4wM0i",
+    "description": "New Year Gong Bath - immerse yourself in the healing vibrations of sound, rest deeply, restore balance and reconnect with your inner wisdom to begin 2027 in Harmony\nGong Bath Booking Link\u00a0"
   },
   {
     "id": "3k5b48tv8nstapqfct327dge46@google.com@20270227T2100",
